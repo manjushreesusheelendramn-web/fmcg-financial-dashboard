@@ -36,6 +36,5 @@ This project compares the financial performance of ITC, Hindustan Unilever (HUL)
 - `FMCG Financial Performance Dashboard.pbix`
 - `FMCG Data.xlsx`
 - `FMCG_Financial_Performance_Project_Report`
-- Project Report (PDF)
 
 ---
